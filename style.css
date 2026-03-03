@@ -1,0 +1,25 @@
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh;
+    text-align: center;
+    
+    
+}
+.navbar{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.projetos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+
+}
+.projetos div div{
+    flex: 1 1 300px;
+}
